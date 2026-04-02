@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|c:\\users\\kosti\\source\\repos\\labcalculator\\labcalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|solutionrelative:labcalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|c:\\users\\kosti\\source\\repos\\labcalculator\\labcalculator\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|solutionrelative:labcalculator\\controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|c:\\users\\kosti\\source\\repos\\labcalculator\\labcalculator\\processor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|solutionrelative:labcalculator\\processor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|c:\\users\\kosti\\source\\repos\\labcalculator\\labcalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|solutionrelative:labcalculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|c:\\users\\kosti\\source\\repos\\labcalculator\\labcalculator\\numbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|solutionrelative:labcalculator\\numbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|c:\\users\\kosti\\source\\repos\\labcalculator\\labcalculator\\memory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|solutionrelative:labcalculator\\memory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|c:\\users\\kosti\\source\\repos\\labcalculator\\labcalculator\\editors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|solutionrelative:labcalculator\\editors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|C:\\Users\\kosti\\source\\repos\\LabCalculator\\labcalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{046457C8-768B-4427-A96A-DC40D8A538DC}|LabCalculator\\LabCalculator.csproj|solutionrelative:labcalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Program.cs",
+              "RelativeDocumentMoniker": "LabCalculator\\Program.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Program.cs",
+              "RelativeToolTip": "LabCalculator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T03:45:41.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Form1.cs",
+              "RelativeDocumentMoniker": "LabCalculator\\Form1.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Form1.cs",
+              "RelativeToolTip": "LabCalculator\\Form1.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAwHgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:41:45.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Controller.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Controller.cs",
+              "RelativeDocumentMoniker": "LabCalculator\\Controller.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Controller.cs",
+              "RelativeToolTip": "LabCalculator\\Controller.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAwGAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:40:52.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Processor.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Processor.cs",
+              "RelativeDocumentMoniker": "LabCalculator\\Processor.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Processor.cs",
+              "RelativeToolTip": "LabCalculator\\Processor.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:40:32.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Memory.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Memory.cs",
+              "RelativeDocumentMoniker": "LabCalculator\\Memory.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Memory.cs",
+              "RelativeToolTip": "LabCalculator\\Memory.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:40:13.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Editors.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Editors.cs",
+              "RelativeDocumentMoniker": "LabCalculator\\Editors.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Editors.cs",
+              "RelativeToolTip": "LabCalculator\\Editors.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAmwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:39:45.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Numbers.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Numbers.cs",
+              "RelativeDocumentMoniker": "LabCalculator\\Numbers.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Numbers.cs",
+              "RelativeToolTip": "LabCalculator\\Numbers.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAUwGYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:38:46.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Form1.cs",
+              "RelativeDocumentMoniker": "LabCalculator\\Form1.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\LabCalculator\\LabCalculator\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LabCalculator\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T15:38:25.993Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

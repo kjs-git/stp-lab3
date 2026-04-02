@@ -1,0 +1,16 @@
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\bin\Debug\net9.0-windows\LabCalculator.exe
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\bin\Debug\net9.0-windows\LabCalculator.deps.json
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\bin\Debug\net9.0-windows\LabCalculator.runtimeconfig.json
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\bin\Debug\net9.0-windows\LabCalculator.dll
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\bin\Debug\net9.0-windows\LabCalculator.pdb
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\obj\Debug\net9.0-windows\LabCalculator.Form1.resources
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\obj\Debug\net9.0-windows\LabCalculator.csproj.GenerateResource.cache
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\obj\Debug\net9.0-windows\LabCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\obj\Debug\net9.0-windows\LabCalculator.AssemblyInfoInputs.cache
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\obj\Debug\net9.0-windows\LabCalculator.AssemblyInfo.cs
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\obj\Debug\net9.0-windows\LabCalculator.csproj.CoreCompileInputs.cache
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\obj\Debug\net9.0-windows\LabCalculator.dll
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\obj\Debug\net9.0-windows\refint\LabCalculator.dll
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\obj\Debug\net9.0-windows\LabCalculator.pdb
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\obj\Debug\net9.0-windows\LabCalculator.genruntimeconfig.cache
+C:\Users\kosti\source\repos\LabCalculator\LabCalculator\obj\Debug\net9.0-windows\ref\LabCalculator.dll
